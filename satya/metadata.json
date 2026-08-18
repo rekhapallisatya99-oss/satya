@@ -1,0 +1,8 @@
+{
+  "name": "LAVANYA",
+  "description": "LUXORA Smart Fashion Store Management — Manage Fashion. Understand Sales. Make Smarter Decisions. Commercial-grade ERP and decision intelligence portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
